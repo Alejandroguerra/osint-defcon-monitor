@@ -1,14 +1,16 @@
 {
-    "timestamp": "2026-11-28 12:25:28",
-    "defcon": 5,
-    "score": 0,
-    "triggers": [],
+    "timestamp": "2026-11-28 20:28:33",
+    "defcon": 4,
+    "score": 45,
+    "triggers": [
+        "[VIP/TÁCTICO] Movimiento clave detectado: ae1254 (COBRA27)"
+    ],
     "aviones": [
         {
-            "lat": 46.2027,
-            "lon": 0.8074,
-            "heading": 208.37,
-            "name": "Tráfico: EJU83UB (440248)",
+            "lat": 33.4578,
+            "lon": -90.6832,
+            "heading": 170.27,
+            "name": "Tráfico: DAL2695 (ac21e4)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -20,10 +22,10 @@
             "text": "✈"
         },
         {
-            "lat": 40.5548,
-            "lon": -3.5564,
-            "heading": 13.96,
-            "name": "Tráfico: INI261 (343183)",
+            "lat": 27.8244,
+            "lon": 79.3021,
+            "heading": 292.42,
+            "name": "Tráfico: THA331 (8851e7)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -35,10 +37,10 @@
             "text": "✈"
         },
         {
-            "lat": 47.9837,
-            "lon": 10.2267,
-            "heading": 59.51,
-            "name": "Tráfico: WZZ8NV (471f55)",
+            "lat": 25.4781,
+            "lon": -79.8456,
+            "heading": 308.92,
+            "name": "Tráfico: N983QS (adb7b8)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -50,10 +52,10 @@
             "text": "✈"
         },
         {
-            "lat": 28.0386,
-            "lon": -82.5284,
-            "heading": 0.27,
-            "name": "Tráfico: SWA4269 (ac379a)",
+            "lat": 38.4729,
+            "lon": -77.6306,
+            "heading": 221.99,
+            "name": "Tráfico: AAL640 (a08021)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -65,10 +67,10 @@
             "text": "✈"
         },
         {
-            "lat": -5.1331,
-            "lon": 105.9282,
-            "heading": 334.52,
-            "name": "Tráfico: CTV946 (8a0378)",
+            "lat": 46.3539,
+            "lon": 5.3215,
+            "heading": 125.89,
+            "name": "Tráfico: CRL910 (39cc8a)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -80,10 +82,10 @@
             "text": "✈"
         },
         {
-            "lat": 40.1206,
-            "lon": 32.5843,
-            "heading": 106.37,
-            "name": "Tráfico: IAW308 (72866e)",
+            "lat": 33.012,
+            "lon": -113.4195,
+            "heading": 64.12,
+            "name": "Tráfico: N632PS (a84680)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -95,10 +97,10 @@
             "text": "✈"
         },
         {
-            "lat": 29.5998,
-            "lon": -98.7479,
-            "heading": 16.17,
-            "name": "Tráfico: ENY3372 (a3c94c)",
+            "lat": 40.4827,
+            "lon": -98.816,
+            "heading": 261.94,
+            "name": "Tráfico: N433AM (a52e4f)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -110,10 +112,10 @@
             "text": "✈"
         },
         {
-            "lat": 27.4915,
-            "lon": 79.9276,
-            "heading": 310.13,
-            "name": "Tráfico: IGO788 (8016c5)",
+            "lat": 38.8971,
+            "lon": -118.1035,
+            "heading": 335.56,
+            "name": "Tráfico: N56PW (a725eb)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -125,10 +127,10 @@
             "text": "✈"
         },
         {
-            "lat": 3.7332,
-            "lon": 100.5458,
-            "heading": 314.07,
-            "name": "Tráfico: IGO1028 (80182d)",
+            "lat": 42.5582,
+            "lon": -8.46,
+            "heading": 262.36,
+            "name": "Tráfico: AEA7306 (3453c1)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -140,10 +142,10 @@
             "text": "✈"
         },
         {
-            "lat": 41.6236,
-            "lon": 29.0764,
-            "heading": 312.22,
-            "name": "Tráfico: TKJ6JC (4bd8cd)",
+            "lat": 33.8944,
+            "lon": -84.7321,
+            "heading": 141.84,
+            "name": "Tráfico: AAL1009 (ab2729)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -155,10 +157,10 @@
             "text": "✈"
         },
         {
-            "lat": 41.4774,
-            "lon": -85.2655,
-            "heading": 159.69,
-            "name": "Tráfico: N780MD (aa919d)",
+            "lat": 48.3411,
+            "lon": 6.7659,
+            "heading": 195.44,
+            "name": "Tráfico: NSZ5075 (4784c2)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -170,10 +172,10 @@
             "text": "✈"
         },
         {
-            "lat": 45.4542,
-            "lon": 22.1051,
-            "heading": 306.42,
-            "name": "Tráfico: THY2GN (4bb263)",
+            "lat": 45.4326,
+            "lon": -74.2273,
+            "heading": 263.78,
+            "name": "Tráfico: ASP653 (c031a0)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -185,10 +187,10 @@
             "text": "✈"
         },
         {
-            "lat": 39.2795,
-            "lon": -4.7017,
-            "heading": 22.12,
-            "name": "Tráfico: RAM764B (020123)",
+            "lat": 47.8876,
+            "lon": 22.0393,
+            "heading": 108.75,
+            "name": "Tráfico: WMT572 (471dbd)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -200,10 +202,10 @@
             "text": "✈"
         },
         {
-            "lat": 38.0932,
-            "lon": -10.6566,
-            "heading": 244.76,
-            "name": "Tráfico: IBE0169 (345319)",
+            "lat": -20.8725,
+            "lon": -46.2697,
+            "heading": 177.94,
+            "name": "Tráfico: TAM3605 (e49bfe)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -215,10 +217,10 @@
             "text": "✈"
         },
         {
-            "lat": 45.4917,
-            "lon": 8.7611,
-            "heading": 349.3,
-            "name": "Tráfico: UAE4PV (8963f3)",
+            "lat": 37.5006,
+            "lon": -122.4775,
+            "heading": 180,
+            "name": "Tráfico: N9627H (ad66e9)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -230,10 +232,10 @@
             "text": "✈"
         },
         {
-            "lat": 29.3603,
-            "lon": -94.0775,
-            "heading": 273.41,
-            "name": "Tráfico: SWA4775 (ac2859)",
+            "lat": 37.7204,
+            "lon": -122.2111,
+            "heading": 50.67,
+            "name": "Tráfico: UAL1766 (ac59aa)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -245,10 +247,10 @@
             "text": "✈"
         },
         {
-            "lat": 52.3317,
-            "lon": 13.411,
-            "heading": 68.81,
-            "name": "Tráfico: KLM29G (484f18)",
+            "lat": 31.0164,
+            "lon": -65.4,
+            "heading": 149.91,
+            "name": "Tráfico: N814QS (ab19a7)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -260,10 +262,10 @@
             "text": "✈"
         },
         {
-            "lat": 40.5887,
-            "lon": 31.8068,
-            "heading": 288.06,
-            "name": "Tráfico: THY2NC (4bb062)",
+            "lat": 34.827,
+            "lon": -80.3381,
+            "heading": 204.56,
+            "name": "Tráfico: JIA5374 (a6e376)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -275,10 +277,10 @@
             "text": "✈"
         },
         {
-            "lat": 35.8919,
-            "lon": -86.5126,
-            "heading": 150.27,
-            "name": "Tráfico: DAL1221 (ac382e)",
+            "lat": 37.9827,
+            "lon": -87.136,
+            "heading": 83.97,
+            "name": "Tráfico: EJA968 (ad7b4d)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -290,10 +292,10 @@
             "text": "✈"
         },
         {
-            "lat": 40.1276,
-            "lon": -3.653,
-            "heading": 74.18,
-            "name": "Tráfico: IBE0222 (345109)",
+            "lat": 26.5893,
+            "lon": -98.6167,
+            "heading": 7.5,
+            "name": "Tráfico: N6410N (a86b57)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -305,10 +307,10 @@
             "text": "✈"
         },
         {
-            "lat": 40.6919,
-            "lon": 117.8721,
-            "heading": 214.2,
-            "name": "Tráfico: CQH6540 (780c64)",
+            "lat": 15.5946,
+            "lon": 91.9549,
+            "heading": 284.04,
+            "name": "Tráfico: UAE377 (8963e5)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -320,10 +322,10 @@
             "text": "✈"
         },
         {
-            "lat": 23.0993,
-            "lon": 73.5603,
-            "heading": 87.45,
-            "name": "Tráfico: ADY063 (8965fb)",
+            "lat": 27.3299,
+            "lon": -97.948,
+            "heading": 37.81,
+            "name": "Tráfico: EJA551 (a70491)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -335,10 +337,10 @@
             "text": "✈"
         },
         {
-            "lat": 51.3889,
-            "lon": -2.1985,
-            "heading": 96.26,
-            "name": "Tráfico: AAL136 (abafe4)",
+            "lat": 24.4979,
+            "lon": 54.2961,
+            "heading": 110.64,
+            "name": "Tráfico: ETD71M (896462)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -350,10 +352,10 @@
             "text": "✈"
         },
         {
-            "lat": 30.5491,
-            "lon": 38.7809,
-            "heading": 357.97,
-            "name": "Tráfico: MEA365 (748027)",
+            "lat": 29.997,
+            "lon": -99.4453,
+            "heading": 111.41,
+            "name": "Tráfico: N797TW (aad3c4)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -365,10 +367,10 @@
             "text": "✈"
         },
         {
-            "lat": 45.9044,
-            "lon": -84.7757,
-            "heading": 32.11,
-            "name": "Tráfico: ETH3504 (04015c)",
+            "lat": 51.6025,
+            "lon": -58.7576,
+            "heading": 232.17,
+            "name": "Tráfico: VIR91U (4077d4)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -380,10 +382,10 @@
             "text": "✈"
         },
         {
-            "lat": 23.2783,
-            "lon": 113.7365,
-            "heading": 342.21,
-            "name": "Tráfico: HBH8018 (7813fc)",
+            "lat": -37.6042,
+            "lon": 144.6366,
+            "heading": 343.92,
+            "name": "Tráfico: JST432 (7c7885)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -395,10 +397,10 @@
             "text": "✈"
         },
         {
-            "lat": 52.4451,
-            "lon": 7.1529,
-            "heading": 57.53,
-            "name": "Tráfico: DEVAP (3d3c2b)",
+            "lat": 47.664,
+            "lon": 17.6493,
+            "heading": 294.06,
+            "name": "Tráfico: BEL7WC (44cc43)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -410,10 +412,10 @@
             "text": "✈"
         },
         {
-            "lat": 35.1559,
-            "lon": 126.831,
-            "heading": 209.74,
-            "name": "Tráfico: AAR8148 (71c074)",
+            "lat": 35.0911,
+            "lon": -119.1422,
+            "heading": 321.25,
+            "name": "Tráfico: N904LR (ac7f12)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -425,10 +427,10 @@
             "text": "✈"
         },
         {
-            "lat": 22.1054,
-            "lon": 113.1611,
-            "heading": 245.72,
-            "name": "Tráfico: CSN391 (781666)",
+            "lat": 43.7214,
+            "lon": -80.1772,
+            "heading": 277.63,
+            "name": "Tráfico: ENY3608 (aac03d)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -440,10 +442,10 @@
             "text": "✈"
         },
         {
-            "lat": 25.4434,
-            "lon": 119.1707,
-            "heading": 46.74,
-            "name": "Tráfico: AMU120 (78041b)",
+            "lat": 34.0107,
+            "lon": -117.7626,
+            "heading": 288.3,
+            "name": "Tráfico: N323JH (a37a45)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -455,10 +457,10 @@
             "text": "✈"
         },
         {
-            "lat": 20.0723,
-            "lon": -156.003,
-            "heading": 301.33,
-            "name": "Tráfico: N770VF (aa6ae8)",
+            "lat": 10.343,
+            "lon": -63.599,
+            "heading": 226.97,
+            "name": "Tráfico: IBE0125 (346555)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -470,10 +472,10 @@
             "text": "✈"
         },
         {
-            "lat": 32.9372,
-            "lon": -80.4727,
-            "heading": 272.98,
-            "name": "Tráfico: FDX1558 (ad8426)",
+            "lat": -34.035,
+            "lon": 151.1991,
+            "heading": 347.55,
+            "name": "Tráfico: SIA221 (76cd6e)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -485,10 +487,10 @@
             "text": "✈"
         },
         {
-            "lat": 37.1595,
-            "lon": 127.2212,
-            "heading": 245.91,
-            "name": "Tráfico: KAL708 (71c272)",
+            "lat": 41.2008,
+            "lon": -74.4813,
+            "heading": 197.41,
+            "name": "Tráfico: UAL147 (a8c4d8)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -500,10 +502,10 @@
             "text": "✈"
         },
         {
-            "lat": 31.3669,
-            "lon": -84.0276,
-            "heading": 128.46,
-            "name": "Tráfico: N61GK (a7ed05)",
+            "lat": 47.775,
+            "lon": 13.0671,
+            "heading": 318.1,
+            "name": "Tráfico: C14 (4409d3)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -515,10 +517,10 @@
             "text": "✈"
         },
         {
-            "lat": 55.5684,
-            "lon": 5.4286,
-            "heading": 211.74,
-            "name": "Tráfico: NOZ9066 (47a32e)",
+            "lat": 27.7773,
+            "lon": -82.0235,
+            "heading": 358.39,
+            "name": "Tráfico: FTT6 (aa001c)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -530,10 +532,10 @@
             "text": "✈"
         },
         {
-            "lat": 48.1228,
-            "lon": 16.5238,
-            "heading": 267.68,
-            "name": "Tráfico: AUA25N (440609)",
+            "lat": 37.6616,
+            "lon": -84.1574,
+            "heading": 352.96,
+            "name": "Tráfico: AAY2831 (ab599a)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -545,10 +547,10 @@
             "text": "✈"
         },
         {
-            "lat": 42.2287,
-            "lon": -83.3276,
-            "heading": 208.33,
-            "name": "Tráfico: EDV5213 (a7cc00)",
+            "lat": 34.7308,
+            "lon": -85.3493,
+            "heading": 91.15,
+            "name": "Tráfico: N678SL (a8fb0b)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -560,10 +562,10 @@
             "text": "✈"
         },
         {
-            "lat": 36.4463,
-            "lon": -88.8506,
-            "heading": 323.55,
-            "name": "Tráfico: SWA4777 (ac57d2)",
+            "lat": 40.96,
+            "lon": -96.5502,
+            "heading": 76.1,
+            "name": "Tráfico: LXJ445 (a55dc3)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -575,10 +577,10 @@
             "text": "✈"
         },
         {
-            "lat": 51.7531,
-            "lon": -0.1741,
-            "heading": 351.36,
-            "name": "Tráfico: UAL17 (a2551a)",
+            "lat": 32.5066,
+            "lon": -115.7938,
+            "heading": 117.58,
+            "name": "Tráfico: ASA641 (a1cc1f)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -590,10 +592,10 @@
             "text": "✈"
         },
         {
-            "lat": 39.3044,
-            "lon": -85.5714,
-            "heading": 172.74,
-            "name": "Tráfico: N744TL (aa031a)",
+            "lat": 40.792,
+            "lon": -73.8653,
+            "heading": 212.2,
+            "name": "Tráfico: RPA4401 (a55f6c)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -605,10 +607,10 @@
             "text": "✈"
         },
         {
-            "lat": 40.3176,
-            "lon": 0.8566,
-            "heading": 231.62,
-            "name": "Tráfico: VLG4UG (344693)",
+            "lat": 49.2492,
+            "lon": 4.7694,
+            "heading": 67.68,
+            "name": "Tráfico: AFR55DW (39bda3)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -620,10 +622,10 @@
             "text": "✈"
         },
         {
-            "lat": 32.9479,
-            "lon": -97.0259,
-            "heading": 180.45,
-            "name": "Tráfico: AAL2261 (a05cf3)",
+            "lat": 36.9717,
+            "lon": -82.4399,
+            "heading": 342.9,
+            "name": "Tráfico: N190TT (a169e6)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -635,10 +637,10 @@
             "text": "✈"
         },
         {
-            "lat": 48.5606,
-            "lon": 2.7314,
-            "heading": 157.43,
-            "name": "Tráfico: FBXNG (385da6)",
+            "lat": 30.5091,
+            "lon": -110.0129,
+            "heading": 334.22,
+            "name": "Tráfico: VOI740 (0d08eb)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -650,10 +652,10 @@
             "text": "✈"
         },
         {
-            "lat": 36.121,
-            "lon": 130.3617,
-            "heading": 293.31,
-            "name": "Tráfico: TWB246 (71c752)",
+            "lat": -43.4428,
+            "lon": 172.2139,
+            "heading": 104.81,
+            "name": "Tráfico: ZKEBJ (c8290b)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -665,10 +667,10 @@
             "text": "✈"
         },
         {
-            "lat": 40.6315,
-            "lon": -6.7785,
-            "heading": 43.83,
-            "name": "Tráfico: TAP43LY (4952cd)",
+            "lat": 40.885,
+            "lon": 29.4734,
+            "heading": 258.46,
+            "name": "Tráfico: THY6RF (4ba90f)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -680,10 +682,10 @@
             "text": "✈"
         },
         {
-            "lat": 30.3807,
-            "lon": -81.3887,
-            "heading": 357.11,
-            "name": "Tráfico: AAL1909 (a1515b)",
+            "lat": 53.423,
+            "lon": -114.5108,
+            "heading": 274.09,
+            "name": "Tráfico: CWA935 (c063c0)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -695,10 +697,10 @@
             "text": "✈"
         },
         {
-            "lat": 37.3911,
-            "lon": 18.3676,
-            "heading": 129.86,
-            "name": "Tráfico: EJU12FU (440cb1)",
+            "lat": 39.4405,
+            "lon": -85.8565,
+            "heading": 148.38,
+            "name": "Tráfico: LXJ263 (a28ab5)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -710,10 +712,10 @@
             "text": "✈"
         },
         {
-            "lat": -22.6083,
-            "lon": 149.313,
-            "heading": 145.73,
-            "name": "Tráfico: JST909 (7c6c92)",
+            "lat": 4.6651,
+            "lon": -74.4945,
+            "heading": 303.98,
+            "name": "Tráfico: LRC698 (ad63a8)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -725,10 +727,10 @@
             "text": "✈"
         },
         {
-            "lat": 42.6028,
-            "lon": -108.271,
-            "heading": 250.96,
-            "name": "Tráfico: UPS844 (a3f579)",
+            "lat": 40.4426,
+            "lon": -78.5442,
+            "heading": 272.58,
+            "name": "Tráfico:  (a506e1)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -740,10 +742,10 @@
             "text": "✈"
         },
         {
-            "lat": 34.3446,
-            "lon": -83.5649,
-            "heading": 223.6,
-            "name": "Tráfico: DAL2950 (a33d62)",
+            "lat": 27.3835,
+            "lon": 78.2753,
+            "heading": 128,
+            "name": "Tráfico: AFR258 (39cf09)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -755,10 +757,10 @@
             "text": "✈"
         },
         {
-            "lat": -12.5678,
-            "lon": -43.5257,
-            "heading": 58.24,
-            "name": "Tráfico: TAM3504 (e490f1)",
+            "lat": 35.8622,
+            "lon": -83.2925,
+            "heading": 239.26,
+            "name": "Tráfico: GTI8054 (a28bb9)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -770,10 +772,10 @@
             "text": "✈"
         },
         {
-            "lat": 38.3058,
-            "lon": -80.6597,
-            "heading": 84.62,
-            "name": "Tráfico: SWA4124 (abb222)",
+            "lat": 41.7117,
+            "lon": -103.2695,
+            "heading": 315.67,
+            "name": "Tráfico: AAL1443 (adea26)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -785,10 +787,10 @@
             "text": "✈"
         },
         {
-            "lat": 22.0595,
-            "lon": 101.1536,
-            "heading": 158.08,
-            "name": "Tráfico: CSC8195 (7821ff)",
+            "lat": 37.277,
+            "lon": 126.6237,
+            "heading": 324.37,
+            "name": "Tráfico: AAR358 (71c511)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -800,10 +802,10 @@
             "text": "✈"
         },
         {
-            "lat": 23.5372,
-            "lon": 113.8211,
-            "heading": 76.55,
-            "name": "Tráfico: CCA1796 (78103b)",
+            "lat": 33.7473,
+            "lon": 127.2866,
+            "heading": 47.9,
+            "name": "Tráfico: ESR922 (71c588)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -815,10 +817,10 @@
             "text": "✈"
         },
         {
-            "lat": 42.9175,
-            "lon": -8.2728,
-            "heading": 274.82,
-            "name": "Tráfico: AAL743 (ab1fa7)",
+            "lat": 38.2524,
+            "lon": -91.2216,
+            "heading": 62.24,
+            "name": "Tráfico: N2446G (a2420c)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -830,10 +832,10 @@
             "text": "✈"
         },
         {
-            "lat": 41.2773,
-            "lon": -88.6719,
-            "heading": 25.94,
-            "name": "Tráfico: ENY3845 (a9f3ad)",
+            "lat": 38.7183,
+            "lon": 25.8581,
+            "heading": 332.14,
+            "name": "Tráfico: PGT1520 (4bb844)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -845,10 +847,10 @@
             "text": "✈"
         },
         {
-            "lat": 13.3859,
-            "lon": 121.5252,
-            "heading": 325.35,
-            "name": "Tráfico: CEB964 (7586ca)",
+            "lat": 31.4176,
+            "lon": 39.1107,
+            "heading": 130.65,
+            "name": "Tráfico: PGT130 (4bb873)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -860,10 +862,10 @@
             "text": "✈"
         },
         {
-            "lat": 42.8378,
-            "lon": -78.4291,
-            "heading": 119.93,
-            "name": "Tráfico: N190PM (a1697c)",
+            "lat": 35.3031,
+            "lon": -115.347,
+            "heading": 226.79,
+            "name": "Tráfico: QTR90B (06a12d)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -875,10 +877,10 @@
             "text": "✈"
         },
         {
-            "lat": -20.7916,
-            "lon": -44.3061,
-            "heading": 39.16,
-            "name": "Tráfico: AZU2744 (e495cf)",
+            "lat": 21.1446,
+            "lon": 68.7029,
+            "heading": 293.88,
+            "name": "Tráfico: AIC81P (80159e)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -890,10 +892,10 @@
             "text": "✈"
         },
         {
-            "lat": 38.0221,
-            "lon": -7.1245,
-            "heading": 326.54,
-            "name": "Tráfico: EIN58P (4ca6c4)",
+            "lat": 21.8366,
+            "lon": 119.2593,
+            "heading": 66.22,
+            "name": "Tráfico: THA642 (88510f)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -905,10 +907,10 @@
             "text": "✈"
         },
         {
-            "lat": 37.8932,
-            "lon": -79.1173,
-            "heading": 228.46,
-            "name": "Tráfico: DAL1515 (a3d039)",
+            "lat": 14.7598,
+            "lon": 79.3173,
+            "heading": 117.04,
+            "name": "Tráfico: AIC2105 (8013ed)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -920,10 +922,10 @@
             "text": "✈"
         },
         {
-            "lat": 56.7629,
-            "lon": 18.3935,
-            "heading": 63.59,
-            "name": "Tráfico: CSN332 (781361)",
+            "lat": 33.8408,
+            "lon": -95.0435,
+            "heading": 249.15,
+            "name": "Tráfico: AAL865 (ad3c16)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -935,10 +937,10 @@
             "text": "✈"
         },
         {
-            "lat": 28.1524,
-            "lon": 120.6445,
-            "heading": 18.29,
-            "name": "Tráfico: CQH6570 (7812c4)",
+            "lat": 19.2276,
+            "lon": -97.4404,
+            "heading": 93.91,
+            "name": "Tráfico: SLI2522 (0d0ae8)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -950,10 +952,10 @@
             "text": "✈"
         },
         {
-            "lat": 39.8797,
-            "lon": 39.0014,
-            "heading": 241.03,
-            "name": "Tráfico: ICL852 (448466)",
+            "lat": -40.3198,
+            "lon": 175.6421,
+            "heading": 270,
+            "name": "Tráfico: ANZ579M (c8244b)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -965,10 +967,10 @@
             "text": "✈"
         },
         {
-            "lat": 25.8485,
-            "lon": -100.2341,
-            "heading": 301.33,
-            "name": "Tráfico: ENY3862 (a2af23)",
+            "lat": 38.0625,
+            "lon": -5.8831,
+            "heading": 49.57,
+            "name": "Tráfico: EJU74JR (440cbf)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -980,10 +982,10 @@
             "text": "✈"
         },
         {
-            "lat": 46.2464,
-            "lon": 21.1547,
-            "heading": 114.71,
-            "name": "Tráfico: SIA305 (76cda1)",
+            "lat": 33.3739,
+            "lon": -113.3413,
+            "heading": 302.3,
+            "name": "Tráfico: N525JN (a69c56)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -995,10 +997,10 @@
             "text": "✈"
         },
         {
-            "lat": 29.834,
-            "lon": -78.4325,
-            "heading": 9.62,
-            "name": "Tráfico: AAL1937 (a55218)",
+            "lat": 58.4291,
+            "lon": -168.4623,
+            "heading": 69.57,
+            "name": "Tráfico: HGO713 (4080f9)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1010,10 +1012,10 @@
             "text": "✈"
         },
         {
-            "lat": 51.3738,
-            "lon": -0.4805,
-            "heading": 323.35,
-            "name": "Tráfico: MSR777 (010283)",
+            "lat": 27.8961,
+            "lon": -110.5862,
+            "heading": 178.84,
+            "name": "Tráfico: WJA2282 (c07193)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1025,10 +1027,10 @@
             "text": "✈"
         },
         {
-            "lat": 51.3189,
-            "lon": 7.6145,
-            "heading": 288.14,
-            "name": "Tráfico: WMT2553 (4d24d8)",
+            "lat": 32.2431,
+            "lon": -85.3562,
+            "heading": 48.57,
+            "name": "Tráfico: JIA5413 (a6ebc6)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1040,10 +1042,10 @@
             "text": "✈"
         },
         {
-            "lat": 43.6812,
-            "lon": -79.6174,
-            "heading": 45,
-            "name": "Tráfico: ACA481 (c05ed0)",
+            "lat": 34.9383,
+            "lon": -82.1863,
+            "heading": 212.4,
+            "name": "Tráfico: ENY3731 (a34c68)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1055,10 +1057,580 @@
             "text": "✈"
         },
         {
-            "lat": 47.4382,
-            "lon": -3.8559,
-            "heading": 203.46,
-            "name": "Tráfico: RYR9NF (4caecb)",
+            "lat": 51.6888,
+            "lon": -106.5938,
+            "heading": 313.05,
+            "name": "VIP/Táctico: ae1254 (COBRA27)",
+            "tipo": "Inusual",
+            "color": [
+                255,
+                140,
+                0,
+                255
+            ],
+            "size": 20,
+            "text": "✈"
+        },
+        {
+            "lat": 48.0085,
+            "lon": -3.563,
+            "heading": 36.68,
+            "name": "Tráfico: TAP58Y (495155)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 47.4003,
+            "lon": -122.5841,
+            "heading": 316.95,
+            "name": "Tráfico: ASA53 (acf846)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 15.1959,
+            "lon": -60.9689,
+            "heading": 323,
+            "name": "Tráfico: IWY740 (a7984a)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 30.0377,
+            "lon": -81.239,
+            "heading": 176.29,
+            "name": "Tráfico: UAL2396 (a46d70)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 35.7225,
+            "lon": -121.3603,
+            "heading": 305.94,
+            "name": "Tráfico: UAL39 (a0566a)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 37.644,
+            "lon": -122.5317,
+            "heading": 182.02,
+            "name": "Tráfico: SWA3237 (ab635d)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 38.8568,
+            "lon": -84.6629,
+            "heading": 250.1,
+            "name": "Tráfico: RPA3675 (aa5657)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 35.992,
+            "lon": -79.5569,
+            "heading": 230.53,
+            "name": "Tráfico: N94822 (ad2d99)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 29.0487,
+            "lon": -81.1098,
+            "heading": 161.82,
+            "name": "Tráfico: MXY1566 (a21efb)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 41.5022,
+            "lon": -93.6737,
+            "heading": 101.56,
+            "name": "Tráfico: N231MA (a20d4b)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 33.9779,
+            "lon": -114.5439,
+            "heading": 281.34,
+            "name": "Tráfico: SWA334 (ac0bb9)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 30.3408,
+            "lon": -87.8596,
+            "heading": 270,
+            "name": "Tráfico: N508DF (a657f9)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 25.3592,
+            "lon": -80.6891,
+            "heading": 192.72,
+            "name": "Tráfico: RPA4662 (a01097)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 47.9149,
+            "lon": -119.7463,
+            "heading": 93.5,
+            "name": "Tráfico: N78TF (aa8fdc)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 26.9169,
+            "lon": -80.5422,
+            "heading": 338.25,
+            "name": "Tráfico: DAL1757 (ac8985)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 37.8465,
+            "lon": -77.0856,
+            "heading": 33.75,
+            "name": "Tráfico: JBU172 (ad935b)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 19.5523,
+            "lon": -67.3991,
+            "heading": 303.06,
+            "name": "Tráfico: SWA4211 (aaa96f)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 47.584,
+            "lon": 4.3432,
+            "heading": 337.02,
+            "name": "Tráfico: AFR95UZ (394c0c)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 49.6917,
+            "lon": 2.3635,
+            "heading": 27.72,
+            "name": "Tráfico: TRA59T (4853d0)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 49.1211,
+            "lon": 10.2469,
+            "heading": 107.81,
+            "name": "Tráfico: AWH93K (3cc24b)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 28.5306,
+            "lon": -82.7506,
+            "heading": 141.71,
+            "name": "Tráfico: UAL608 (a2b150)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 36.9868,
+            "lon": 126.5709,
+            "heading": 287.85,
+            "name": "Tráfico: VJC978 (888225)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 30.7257,
+            "lon": -82.005,
+            "heading": 143.48,
+            "name": "Tráfico: UAL3809 (a1d18f)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 39.1208,
+            "lon": -86.9499,
+            "heading": 281.31,
+            "name": "Tráfico: N498SP (a62f6e)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 33.0953,
+            "lon": -80.5377,
+            "heading": 30.19,
+            "name": "Tráfico: RPA5647 (a21833)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 47.2083,
+            "lon": -122.4769,
+            "heading": 6.32,
+            "name": "Tráfico: SWA547 (ac4c44)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 35.1261,
+            "lon": -101.3412,
+            "heading": 97.59,
+            "name": "Tráfico: N62SA (a81575)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 34.7698,
+            "lon": -80.6426,
+            "heading": 218.88,
+            "name": "Tráfico: N37EL (a431e1)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 32.0107,
+            "lon": -107.2899,
+            "heading": 102.55,
+            "name": "Tráfico: SKW6497 (a671f2)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 44.7572,
+            "lon": 10.5244,
+            "heading": 291.77,
+            "name": "Tráfico: RYR64VN (4d24eb)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 48.9054,
+            "lon": 0.9677,
+            "heading": 29.56,
+            "name": "Tráfico: RYR2CW (4caee8)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 50.8509,
+            "lon": -114.4955,
+            "heading": 143.88,
+            "name": "Tráfico: CFAYW (c00287)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 35.6602,
+            "lon": -86.876,
+            "heading": 338.55,
+            "name": "Tráfico: DCM3198 (a4ed4f)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 45.5798,
+            "lon": -69.6966,
+            "heading": 233.96,
+            "name": "Tráfico: UAL627 (a8cffd)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 37.5943,
+            "lon": -75.4527,
+            "heading": 211.25,
+            "name": "Tráfico: VXP388 (a9a929)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 59.4121,
+            "lon": 25.1398,
+            "heading": 270.7,
+            "name": "Tráfico: RYR525A (4cadf7)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 40.3895,
+            "lon": -75.7166,
+            "heading": 238.68,
+            "name": "Tráfico: RPA3688 (aa72b1)",
+            "tipo": "Rutina",
+            "color": [
+                100,
+                180,
+                255,
+                200
+            ],
+            "size": 14,
+            "text": "✈"
+        },
+        {
+            "lat": 40.9189,
+            "lon": -72.8757,
+            "heading": 261.25,
+            "name": "Tráfico: CAP3121 (a0c45f)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1070,10 +1642,10 @@
             "text": "✈"
         },
         {
-            "lat": 40.5697,
-            "lon": 22.9205,
-            "heading": 303.88,
-            "name": "Tráfico: FDX4393 (4d23e1)",
+            "lat": 36.7523,
+            "lon": -6.0282,
+            "heading": 20.64,
+            "name": "Tráfico: AYR716 (348396)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1085,10 +1657,10 @@
             "text": "✈"
         },
         {
-            "lat": 44.2508,
-            "lon": -11.2619,
-            "heading": 301.73,
-            "name": "Tráfico: N1326S (a085da)",
+            "lat": 36.1573,
+            "lon": -86.9598,
+            "heading": 275.25,
+            "name": "Tráfico: AAL2962 (a59d5f)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1100,10 +1672,10 @@
             "text": "✈"
         },
         {
-            "lat": 40.0804,
-            "lon": -75.5146,
-            "heading": 249.69,
-            "name": "Tráfico: DAL2506 (a6709b)",
+            "lat": 51.7653,
+            "lon": 23.5903,
+            "heading": 20.57,
+            "name": "Tráfico: THY1DY (4b2a44)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1115,10 +1687,10 @@
             "text": "✈"
         },
         {
-            "lat": 34.8184,
-            "lon": -12.3284,
-            "heading": 31.78,
-            "name": "Tráfico: RYR33VT (4cae64)",
+            "lat": 30.654,
+            "lon": -87.1581,
+            "heading": 349.35,
+            "name": "Tráfico: N12473 (a065f7)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1130,10 +1702,10 @@
             "text": "✈"
         },
         {
-            "lat": 41.9465,
-            "lon": -87.0124,
-            "heading": 288,
-            "name": "Tráfico: ENY4293 (aaa342)",
+            "lat": 39.4402,
+            "lon": -7.077,
+            "heading": 27.19,
+            "name": "Tráfico: TFL6HT (485a84)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1145,10 +1717,10 @@
             "text": "✈"
         },
         {
-            "lat": 31.8183,
-            "lon": -83.6045,
-            "heading": 296.57,
-            "name": "Tráfico: N9557Y (ad4a9e)",
+            "lat": 24.2472,
+            "lon": 89.1846,
+            "heading": 110.47,
+            "name": "Tráfico: RXI9763 (710000)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1160,10 +1732,10 @@
             "text": "✈"
         },
         {
-            "lat": 28.0497,
-            "lon": -82.0164,
-            "heading": 357.46,
-            "name": "Tráfico: N5355C (a6c60a)",
+            "lat": 34.578,
+            "lon": -119.8849,
+            "heading": 124.44,
+            "name": "Tráfico: N1882S (a16113)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1175,10 +1747,10 @@
             "text": "✈"
         },
         {
-            "lat": 38.218,
-            "lon": 13.2168,
-            "heading": 247.12,
-            "name": "Tráfico: RYR82PA (4d2245)",
+            "lat": 37.5157,
+            "lon": -79.4164,
+            "heading": 229.32,
+            "name": "Tráfico: DAL2135 (a41144)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1190,10 +1762,10 @@
             "text": "✈"
         },
         {
-            "lat": 27.1071,
-            "lon": 83.075,
-            "heading": 88.34,
-            "name": "Tráfico: RNA218 (70afb7)",
+            "lat": 42.9049,
+            "lon": -8.2524,
+            "heading": 26.06,
+            "name": "Tráfico: BAW41GC (40838c)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1205,10 +1777,10 @@
             "text": "✈"
         },
         {
-            "lat": 49.705,
-            "lon": 79.6486,
-            "heading": 27.53,
-            "name": "Tráfico: SBI5542 (151ecb)",
+            "lat": 26.7682,
+            "lon": -81.6995,
+            "heading": 350.86,
+            "name": "Tráfico: SLH909 (ac9134)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1220,10 +1792,10 @@
             "text": "✈"
         },
         {
-            "lat": 20.4227,
-            "lon": -86.3042,
-            "heading": 125.06,
-            "name": "Tráfico: CMP104 (0c20bd)",
+            "lat": 43.0449,
+            "lon": 0.2845,
+            "heading": 54.87,
+            "name": "Tráfico: EDW115 (4b18f2)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1235,10 +1807,10 @@
             "text": "✈"
         },
         {
-            "lat": 46.1261,
-            "lon": 12.0405,
-            "heading": 133.4,
-            "name": "Tráfico: EDW130J (4b18b9)",
+            "lat": 32.7372,
+            "lon": -112.2207,
+            "heading": 94.29,
+            "name": "Tráfico: N620JH (a8170d)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1250,10 +1822,10 @@
             "text": "✈"
         },
         {
-            "lat": 51.4438,
-            "lon": -1.7456,
-            "heading": 95.57,
-            "name": "Tráfico: MSR5531 (0100a5)",
+            "lat": 40.2568,
+            "lon": -78.087,
+            "heading": 167.77,
+            "name": "Tráfico: N588AM (a793ac)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1265,10 +1837,10 @@
             "text": "✈"
         },
         {
-            "lat": 28.4667,
-            "lon": -16.2933,
-            "heading": 291.29,
-            "name": "Tráfico: IBB81HM (348213)",
+            "lat": 30.4823,
+            "lon": -82.9579,
+            "heading": 114.11,
+            "name": "Tráfico: AAL554 (a0b550)",
             "tipo": "Rutina",
             "color": [
                 100,
@@ -1280,10 +1852,10 @@
             "text": "✈"
         },
         {
-            "lat": 35.7749,
-            "lon": -100.2992,
-            "heading": 147.19,
-            "name": "Tráfico: TZP16 (86d602)",
+            "lat": 37.6454,
+            "lon": -122.3478,
+            "heading": 55.61,
+            "name": "Tráfico: DAL1980 (ab83e8)",
             "tipo": "Rutina",
             "color": [
                 100,
